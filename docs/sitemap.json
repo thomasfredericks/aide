@@ -712,6 +712,12 @@
         ]
       },
       {
+        "title": "CSS : Galerie",
+        "path": "css",
+        "readme": true,
+        "children": []
+      },
+      {
         "title": "Protocole DDP",
         "path": "ddp",
         "readme": true,
