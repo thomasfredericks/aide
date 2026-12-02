@@ -457,6 +457,7 @@ Activités en classe :
 
 Activités en classe :
 
+- [chaos.media](https://chaos.media/)
 - *Travail en classe*.
 
 ## Semaine 15 : 14 décembre / 10 décembre
