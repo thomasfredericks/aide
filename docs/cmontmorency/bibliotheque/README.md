@@ -14,7 +14,7 @@ Bibliographie sélective d’ouvrages disponibles à la bibliothèque du collèg
 ## Audio
 
 - [Designing sound](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=302988&data=05)
-- [Patch & tweak : exploring modular synthesis](https://cmontmorency-intranet.koha.collecto.ca/cgi-bin/koha/catalogue/detail.pl?biblionumber=303820&data=05)
+- [Patch & tweak : exploring modular synthesis](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=303820)
 - [Push turn move : interface design in electronic music](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=303821&data=05)
 - [Pedal crush : stompbox effects for creative music making](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=303822&data=05)
 
@@ -52,7 +52,7 @@ Bibliographie sélective d’ouvrages disponibles à la bibliothèque du collèg
 ## Design visuel
 
 - [Pour changer le monde : 659 affiches des mouvements sociaux au Québec, 1966-2007 / sous la direction de Jean-Pierre Boyer, Jean Desjardins, David Widgington](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=42324)
-- [Publicité sauvage : 25 ans et demi / sous la direction de Marc H. Choko](a/cgi-bin/koha/opac-detail.pl?biblionumber=44357)
+- [Publicité sauvage : 25 ans et demi / sous la direction de Marc H. Choko](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=44357)
 - [The layout look book / Max Weber ; trad. Nadja Leonard](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=30738)
 - [Street art : art urbain, le monde est une toile / Garry Hunter ; traduction, Arthur Desinge](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=51081)
 - [50 artistes incontournables / Valérie Mettais, Louisa Alberti](https://cmontmorency.koha.collecto.ca/cgi-bin/koha/opac-detail.pl?biblionumber=56818)
