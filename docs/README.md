@@ -67,7 +67,9 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
     * [Marges](/creation/visuel/marges/)
 * Culture
   * [Activisme](/culture/activisme/)
-  * [Autorat : droit d’auteur](/culture/autorat/)
+  * Droit
+    * [Droit d’auteur](/culture/droit/auteur/)
+    * [Droit des travailleurs](/culture/droit/travailleurs/)
   * Education
     * [Manifeste pour une éducation résiliente](/culture/education/manifeste/)
     * [Deux systèmes de pensée](/culture/education/sytemes_pensee/)

@@ -1530,6 +1530,16 @@
         "u": "#/culture/manipulations"
     },
     {
+        "t": "Droit des travailleurs",
+        "l": "droit travailleurs",
+        "u": "#/culture/droit/travailleurs"
+    },
+    {
+        "t": "Droit d’auteur",
+        "l": "droit d’auteur",
+        "u": "#/culture/droit/auteur"
+    },
+    {
         "t": "Activisme",
         "l": "activisme",
         "u": "#/culture/activisme"
@@ -1538,11 +1548,6 @@
         "t": "Merdification ( Enshittification )",
         "l": "merdification  enshittification ",
         "u": "#/culture/merdification"
-    },
-    {
-        "t": "Autorat : droit d’auteur",
-        "l": "autorat  droit d’auteur",
-        "u": "#/culture/autorat"
     },
     {
         "t": "Pouvoir, richesse et empathie",

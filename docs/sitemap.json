@@ -384,10 +384,23 @@
         "children": []
       },
       {
-        "title": "Autorat : droit d’auteur",
-        "path": "autorat",
-        "readme": true,
-        "children": []
+        "title": "Droit",
+        "path": "droit",
+        "readme": false,
+        "children": [
+          {
+            "title": "Droit d’auteur",
+            "path": "auteur",
+            "readme": true,
+            "children": []
+          },
+          {
+            "title": "Droit des travailleurs",
+            "path": "travailleurs",
+            "readme": true,
+            "children": []
+          }
+        ]
       },
       {
         "title": "Education",

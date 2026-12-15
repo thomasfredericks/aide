@@ -1,4 +1,4 @@
-# Autorat : droit d’auteur
+# Droit d’auteur
 
 Le droit d’auteur au Québec est une compétence fédérale, donc déterminé par le droit canadien.
 : [Version complète de la Loi sur le droit d’auteur](https://lois.justice.gc.ca/fra/lois/C-42/?wbdisable=tru)
