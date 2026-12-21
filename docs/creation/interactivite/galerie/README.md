@@ -21,6 +21,11 @@ Un **jeu vidéo** est un jeu dans lequel un système automatisé est responsable
 - **IU** : recherche sur l’interface utilisateur
 - **INSTRUMENT** : recherche sur ce qu’est un instrument
 
+## À trier
+
+- [Life Sharing](https://lifesharing.rhizome.org/) *Mot clés : net art, nouveaux médias*.
+- [Cory Arcangel | Super Mario Clouds | Whitney Museum of American Art](https://whitney.org/collection/works/20588) *Mots clés : minimalisme, jeu vidéo, 8 bit, nouveaux médias*.
+
 ## Entrer dans un autre monde
 
 - [Half-Life: Alyx](https://www.half-life.com/en/alyx)
