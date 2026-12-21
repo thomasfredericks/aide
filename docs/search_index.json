@@ -35,34 +35,39 @@
         "u": "#/cmontmorency/bibliotheque"
     },
     {
-        "t": "Jeu L’année de la veille",
-        "l": "jeu l’annee veille",
-        "u": "#/jeu/annee_de_la_veille"
-    },
-    {
         "t": "Remue-méninges sur les qualités d’un bon collaborateur",
         "l": "remue-meninges qualites d’un bon collaborateur",
-        "u": "#/jeu/qualites"
+        "u": "#/ateliers/bon_collaborateur"
     },
     {
-        "t": "Jeu Chat sur ta tête (Cat on Yer Head)",
-        "l": "jeu chat ta tete cat yer head",
-        "u": "#/jeu/chat_sur_ta_tete"
+        "t": "Atelier : Modification d’une règle",
+        "l": "atelier  modification d’une regle",
+        "u": "#/ateliers/modification"
     },
     {
-        "t": "Dilemme du prisonnier",
-        "l": "dilemme prisonnier",
-        "u": "#/jeu/theorie_des_jeux/dilemne_prisonnier"
+        "t": "Atelier : Simulation d’un jeu",
+        "l": "atelier  simulation d’un jeu",
+        "u": "#/ateliers/simulation"
     },
     {
-        "t": "Règles du jeu de cartes Bartok",
-        "l": "regles jeu cartes bartok",
-        "u": "#/jeu/bartok"
+        "t": "Atelier : Effondrement par contrainte",
+        "l": "atelier  effondrement contrainte",
+        "u": "#/ateliers/contrainte"
     },
     {
-        "t": "Jeu Wonder Wander",
-        "l": "jeu wonder wander",
-        "u": "#/jeu/wonder_wander"
+        "t": "Atelier : Synchroniser sans communication",
+        "l": "atelier  synchroniser communication",
+        "u": "#/ateliers/synchronisation"
+    },
+    {
+        "t": "Atelier : Règle supprimée",
+        "l": "atelier  regle supprimee",
+        "u": "#/ateliers/suppression"
+    },
+    {
+        "t": "Atelier : affordance en 1 minute",
+        "l": "atelier  affordance 1 minute",
+        "u": "#/ateliers/affordance"
     },
     {
         "t": "Électronique : Référence de tension",
@@ -595,14 +600,9 @@
         "u": "#/creation/audiovisuel/processus"
     },
     {
-        "t": "Expérience multimédia interactive",
-        "l": "experience multimedia interactive",
-        "u": "#/creation/interactivite/experience"
-    },
-    {
-        "t": "Design de l’interactivité",
-        "l": "design l’interactivite",
-        "u": "#/creation/interactivite/design"
+        "t": "Interactivité",
+        "l": "interactivite",
+        "u": "#/creation/interactivite"
     },
     {
         "t": "Qualités d’une bonne expérience interactive",
@@ -620,34 +620,9 @@
         "u": "#/creation/interactivite/galerie"
     },
     {
-        "t": "Atelier : Modification d’une règle",
-        "l": "atelier  modification d’une regle",
-        "u": "#/creation/interactivite/ateliers/modification"
-    },
-    {
-        "t": "Atelier : Simulation d’un jeu",
-        "l": "atelier  simulation d’un jeu",
-        "u": "#/creation/interactivite/ateliers/simulation"
-    },
-    {
-        "t": "Atelier : Effondrement par contrainte",
-        "l": "atelier  effondrement contrainte",
-        "u": "#/creation/interactivite/ateliers/contrainte"
-    },
-    {
-        "t": "Atelier : Synchroniser sans communication",
-        "l": "atelier  synchroniser communication",
-        "u": "#/creation/interactivite/ateliers/synchronisation"
-    },
-    {
-        "t": "Atelier : Règle supprimée",
-        "l": "atelier  regle supprimee",
-        "u": "#/creation/interactivite/ateliers/suppression"
-    },
-    {
-        "t": "Atelier : affordance en 1 minute",
-        "l": "atelier  affordance 1 minute",
-        "u": "#/creation/interactivite/ateliers/affordance"
+        "t": "Design de l’interactivité",
+        "l": "design l’interactivite",
+        "u": "#/creation/interactivite/regles"
     },
     {
         "t": "Actions émergentes",
@@ -670,14 +645,9 @@
         "u": "#/creation/interactivite/continuum"
     },
     {
-        "t": "Interactivité : scénarisation",
-        "l": "interactivite  scenarisation",
-        "u": "#/creation/interactivite/scenarisation"
-    },
-    {
-        "t": "Production > Maquettage > Technique",
-        "l": "production > maquettage > technique",
-        "u": "#/creation/interactivite/planification"
+        "t": "Quatre(4) caractéristiques particulières aux œuvres interactives",
+        "l": "quatre(4 caracteristiques particulieres œuvres interactives",
+        "u": "#/creation/interactivite/caracteristiques"
     },
     {
         "t": "Public cible d’interacteurs",
@@ -685,19 +655,24 @@
         "u": "#/creation/interactivite/public"
     },
     {
-        "t": "Analyse d’une œuvre interactive",
-        "l": "analyse d’une œuvre interactive",
-        "u": "#/creation/interactivite/analyse"
+        "t": "Conception d’une expérience interactive",
+        "l": "conception d’une experience interactive",
+        "u": "#/creation/interactivite/conception"
+    },
+    {
+        "t": "Production > Maquettage > Technique",
+        "l": "production > maquettage > technique",
+        "u": "#/creation/interactivite/conception/technique"
+    },
+    {
+        "t": "Interactivité : scénarisation",
+        "l": "interactivite  scenarisation",
+        "u": "#/creation/interactivite/conception/scenarisation"
     },
     {
         "t": "L’interactivité est une conversation",
         "l": "l’interactivite conversation",
         "u": "#/creation/interactivite/conversation"
-    },
-    {
-        "t": "Démo de faisabilité",
-        "l": "demo faisabilite",
-        "u": "#/creation/interactivite/faisabilite"
     },
     {
         "t": "Pecha Kucha",
@@ -743,6 +718,11 @@
         "t": "CRAP : quatre (4) principes de design",
         "l": "crap  quatre 4 principes design",
         "u": "#/creation/visuel/crap"
+    },
+    {
+        "t": "Galerie de projets visuels et graphiques",
+        "l": "galerie projets visuels graphiques",
+        "u": "#/creation/visuel/galerie"
     },
     {
         "t": "Marges",
@@ -828,6 +808,31 @@
         "t": "Tutoriel : Bande de pixels avec un Arduino Terminals Nano R4",
         "l": "tutoriel  bande pixels arduino terminals nano r4",
         "u": "#/tutoriels/pixels/terminals"
+    },
+    {
+        "t": "Jeu L’année de la veille",
+        "l": "jeu l’annee veille",
+        "u": "#/jeux/annee_de_la_veille"
+    },
+    {
+        "t": "Dilemme du prisonnier",
+        "l": "dilemme prisonnier",
+        "u": "#/jeux/dilemne_prisonnier"
+    },
+    {
+        "t": "Jeu Chat sur ta tête (Cat on Yer Head)",
+        "l": "jeu chat ta tete cat yer head",
+        "u": "#/jeux/chat_sur_ta_tete"
+    },
+    {
+        "t": "Règles du jeu de cartes Bartok",
+        "l": "regles jeu cartes bartok",
+        "u": "#/jeux/bartok"
+    },
+    {
+        "t": "Jeu Wonder Wander",
+        "l": "jeu wonder wander",
+        "u": "#/jeux/wonder_wander"
     },
     {
         "t": "Logiciels",

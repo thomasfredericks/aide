@@ -823,9 +823,8 @@ body {
 }
 
 .markdown-section em {
-  color: #666;
   font-style: italic;
-  font-weight: bold;
+  font-weight: n;
 }
 
 .markdown-section code,

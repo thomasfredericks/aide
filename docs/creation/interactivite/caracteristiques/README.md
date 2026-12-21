@@ -1,4 +1,4 @@
-# Analyse d’une œuvre interactive
+# Quatre(4) caractéristiques particulières aux œuvres interactives
 
 Cette page utilise reprend l’approche développée par Paola Antonelli, Anna Burckhardt et Paul Galloway dans leur livre [Never Alone: Video Games as Interactive Design – (+.+) & <*_*>](https://www.sulki-min.com/wp/never-alone/) pour l’analyse d’une œuvre interactive. Lorsque des citations sont indiquées, elles proviennent de cet ouvrage.
 

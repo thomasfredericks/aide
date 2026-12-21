@@ -5,6 +5,14 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
 ![](./cover.webp)
 
 <!-- INDEX START -->
+* Ateliers
+  * [Atelier : affordance en 1 minute](/ateliers/affordance/)
+  * [Remue-méninges sur les qualités d’un bon collaborateur](/ateliers/bon_collaborateur/)
+  * [Atelier : Effondrement par contrainte](/ateliers/contrainte/)
+  * [Atelier : Modification d’une règle](/ateliers/modification/)
+  * [Atelier : Simulation d’un jeu](/ateliers/simulation/)
+  * [Atelier : Règle supprimée](/ateliers/suppression/)
+  * [Atelier : Synchroniser sans communication](/ateliers/synchronisation/)
 * Cmontmorency
   * [Collège Montmorency : Bibliographie sélective de la bibliothèque](/cmontmorency/bibliotheque/)
 * Cours
@@ -31,28 +39,20 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
       * [IU : Rétroaction (feedback)](/creation/esthetique/iu/retroaction/)
       * [IU : Signifiants de l’interface utilisateur](/creation/esthetique/iu/signifiants/)
       * [IU : Typographie](/creation/esthetique/iu/typographie/)
-  * Interactivite
-    * [Analyse d’une œuvre interactive](/creation/interactivite/analyse/)
-    * Ateliers
-      * [Atelier : affordance en 1 minute](/creation/interactivite/ateliers/affordance/)
-      * [Atelier : Effondrement par contrainte](/creation/interactivite/ateliers/contrainte/)
-      * [Atelier : Modification d’une règle](/creation/interactivite/ateliers/modification/)
-      * [Atelier : Simulation d’un jeu](/creation/interactivite/ateliers/simulation/)
-      * [Atelier : Règle supprimée](/creation/interactivite/ateliers/suppression/)
-      * [Atelier : Synchroniser sans communication](/creation/interactivite/ateliers/synchronisation/)
+  * [Interactivité](/creation/interactivite/)
+    * [Quatre(4) caractéristiques particulières aux œuvres interactives](/creation/interactivite/caracteristiques/)
+    * [Conception d’une expérience interactive](/creation/interactivite/conception/)
+      * [Interactivité : scénarisation](/creation/interactivite/conception/scenarisation/)
+      * [Production > Maquettage > Technique](/creation/interactivite/conception/technique/)
     * [Continuum de l’interactivité](/creation/interactivite/continuum/)
     * [L’interactivité est une conversation](/creation/interactivite/conversation/)
-    * [Design de l’interactivité](/creation/interactivite/design/)
     * [Écoute](/creation/interactivite/ecoute/)
     * [Actions émergentes](/creation/interactivite/emergence/)
-    * [Expérience multimédia interactive](/creation/interactivite/experience/)
-    * [Démo de faisabilité](/creation/interactivite/faisabilite/)
     * [Interactivité : galerie](/creation/interactivite/galerie/)
     * [Petite histoire de l’installation interactive​](/creation/interactivite/histoire/)
-    * [Production > Maquettage > Technique](/creation/interactivite/planification/)
     * [Public cible d’interacteurs](/creation/interactivite/public/)
     * [Qualités d’une bonne expérience interactive](/creation/interactivite/qualites/)
-    * [Interactivité : scénarisation](/creation/interactivite/scenarisation/)
+    * [Design de l’interactivité](/creation/interactivite/regles/)
     * [Types d’interaction](/creation/interactivite/types/)
   * [Pecha Kucha](/creation/pecha_kucha/)
   * [Production](/creation/production/)
@@ -62,6 +62,7 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
       * [Logo collectif](/creation/visuel/ateliers/logo/)
       * [Typographie fait d’objets](/creation/visuel/ateliers/typoobjekto/)
     * [CRAP : quatre (4) principes de design](/creation/visuel/crap/)
+    * [Galerie de projets visuels et graphiques](/creation/visuel/galerie/)
     * [Guide de normes graphiques](/creation/visuel/guide/)
       * [Exemple : Guide de normes graphiques pour cartes](/creation/visuel/guide/cartes/)
     * [Marges](/creation/visuel/marges/)
@@ -194,14 +195,12 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
     * Pioarduino
       * [PlatformIO : pioarduino-espressif32](/fabrication/platformio/pioarduino/espressif32/)
   * [Simulation de microélectronique](/fabrication/simulation/)
-* Jeu
-  * [Jeu L’année de la veille](/jeu/annee_de_la_veille/)
-  * [Règles du jeu de cartes Bartok](/jeu/bartok/)
-  * [Jeu Chat sur ta tête (Cat on Yer Head)](/jeu/chat_sur_ta_tete/)
-  * [Remue-méninges sur les qualités d’un bon collaborateur](/jeu/qualites/)
-  * Theorie_Des_Jeux
-    * [Dilemme du prisonnier](/jeu/theorie_des_jeux/dilemne_prisonnier/)
-  * [Jeu Wonder Wander](/jeu/wonder_wander/)
+* Jeux
+  * [Jeu L’année de la veille](/jeux/annee_de_la_veille/)
+  * [Règles du jeu de cartes Bartok](/jeux/bartok/)
+  * [Jeu Chat sur ta tête (Cat on Yer Head)](/jeux/chat_sur_ta_tete/)
+  * [Dilemme du prisonnier](/jeux/dilemne_prisonnier/)
+  * [Jeu Wonder Wander](/jeux/wonder_wander/)
 * [Logiciels](/logiciels/)
   * [Brave](/logiciels/brave/)
   * [Davinci Resolve](/logiciels/davinci_resolve/)

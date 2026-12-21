@@ -7,3 +7,4 @@
 * **Agentivité** : l’utilisateur comprend que ses actions ont des conséquences et conserve une capacité réelle d’agir sur l’expérience.
 * **Fiabilité** : le système fonctionne de manière stable et prévisible dans les conditions prévues.
 * **Accessibilité** : l’expérience peut être utilisée par des personnes ayant des capacités, des besoins et des contextes différents.
+

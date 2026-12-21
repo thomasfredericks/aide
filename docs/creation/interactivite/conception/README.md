@@ -1,17 +1,18 @@
-# Démo de faisabilité
+# Conception d’une expérience interactive
 
 Les mots d’ordre de cette étape sont :
-- Recherche
-- Tests
+- [Scénarisation](./scenarisation/).
+- Tests d’approches et d’outils pour la programmation.
+- Validation de la [technique](./technique/).
+- Construction de l’univers ( « World Building » ).
+- Esquisses et simulations visuelles.
 
-La démo de faisabilité consiste à produire des premières versions d’une multitude d’aspects du projet. En bref, il faut tester le plus d’éléments, mais sans trop approfondir.
-
-L’objectif de la démo est de valider :
-- les choix techniques 
-- les choix esthétiques visuels et sonores
+L’objectif de la conception est de valider :
+- les choix techniques. 
+- les choix esthétiques visuels et sonores.
 - les hypothèses d’usage.
 
-Voici des exemples de tâches à effectuer pour une démo de faisabilité :
+Voici des exemples de tâches à effectuer :
 - Valider les choix esthétiques visuels
     - Concevoir des éléments visuels (assets, interface utilisateur, arrière-plans, animations, etc) qui seront utilisés dans le projet (pas des éléments de présentation ou du site Web). 
     - Concevoir autant les figures que le fond. 
@@ -33,6 +34,3 @@ Voici des exemples de tâches à effectuer pour une démo de faisabilité :
     - Identifier les solutions possibles : caméras, capteurs, microphones, Lidar, Arduino, Kinect/Azure, Leap Motion, etc. 
     - Trouver un exemple similaire à ce qui est désiré. 
     - Préparer un exemple permettant d’obtenir des évènements qui peuvent être intégrés à l’environnement de développement. 
-
-
-

@@ -1,5 +1,54 @@
 [
   {
+    "title": "Ateliers",
+    "path": "ateliers",
+    "readme": false,
+    "children": [
+      {
+        "title": "Atelier : affordance en 1 minute",
+        "path": "affordance",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Remue-méninges sur les qualités d’un bon collaborateur",
+        "path": "bon_collaborateur",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Atelier : Effondrement par contrainte",
+        "path": "contrainte",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Atelier : Modification d’une règle",
+        "path": "modification",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Atelier : Simulation d’un jeu",
+        "path": "simulation",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Atelier : Règle supprimée",
+        "path": "suppression",
+        "readme": true,
+        "children": []
+      },
+      {
+        "title": "Atelier : Synchroniser sans communication",
+        "path": "synchronisation",
+        "readme": true,
+        "children": []
+      }
+    ]
+  },
+  {
     "title": "Cmontmorency",
     "path": "cmontmorency",
     "readme": false,
@@ -162,54 +211,30 @@
         ]
       },
       {
-        "title": "Interactivite",
+        "title": "Interactivité",
         "path": "interactivite",
-        "readme": false,
+        "readme": true,
         "children": [
           {
-            "title": "Analyse d’une œuvre interactive",
-            "path": "analyse",
+            "title": "Quatre(4) caractéristiques particulières aux œuvres interactives",
+            "path": "caracteristiques",
             "readme": true,
             "children": []
           },
           {
-            "title": "Ateliers",
-            "path": "ateliers",
-            "readme": false,
+            "title": "Conception d’une expérience interactive",
+            "path": "conception",
+            "readme": true,
             "children": [
               {
-                "title": "Atelier : affordance en 1 minute",
-                "path": "affordance",
+                "title": "Interactivité : scénarisation",
+                "path": "scenarisation",
                 "readme": true,
                 "children": []
               },
               {
-                "title": "Atelier : Effondrement par contrainte",
-                "path": "contrainte",
-                "readme": true,
-                "children": []
-              },
-              {
-                "title": "Atelier : Modification d’une règle",
-                "path": "modification",
-                "readme": true,
-                "children": []
-              },
-              {
-                "title": "Atelier : Simulation d’un jeu",
-                "path": "simulation",
-                "readme": true,
-                "children": []
-              },
-              {
-                "title": "Atelier : Règle supprimée",
-                "path": "suppression",
-                "readme": true,
-                "children": []
-              },
-              {
-                "title": "Atelier : Synchroniser sans communication",
-                "path": "synchronisation",
+                "title": "Production > Maquettage > Technique",
+                "path": "technique",
                 "readme": true,
                 "children": []
               }
@@ -228,12 +253,6 @@
             "children": []
           },
           {
-            "title": "Design de l’interactivité",
-            "path": "design",
-            "readme": true,
-            "children": []
-          },
-          {
             "title": "Écoute",
             "path": "ecoute",
             "readme": true,
@@ -242,18 +261,6 @@
           {
             "title": "Actions émergentes",
             "path": "emergence",
-            "readme": true,
-            "children": []
-          },
-          {
-            "title": "Expérience multimédia interactive",
-            "path": "experience",
-            "readme": true,
-            "children": []
-          },
-          {
-            "title": "Démo de faisabilité",
-            "path": "faisabilite",
             "readme": true,
             "children": []
           },
@@ -270,12 +277,6 @@
             "children": []
           },
           {
-            "title": "Production > Maquettage > Technique",
-            "path": "planification",
-            "readme": true,
-            "children": []
-          },
-          {
             "title": "Public cible d’interacteurs",
             "path": "public",
             "readme": true,
@@ -288,8 +289,8 @@
             "children": []
           },
           {
-            "title": "Interactivité : scénarisation",
-            "path": "scenarisation",
+            "title": "Design de l’interactivité",
+            "path": "regles",
             "readme": true,
             "children": []
           },
@@ -346,6 +347,12 @@
           {
             "title": "CRAP : quatre (4) principes de design",
             "path": "crap",
+            "readme": true,
+            "children": []
+          },
+          {
+            "title": "Galerie de projets visuels et graphiques",
+            "path": "galerie",
             "readme": true,
             "children": []
           },
@@ -1186,8 +1193,8 @@
     ]
   },
   {
-    "title": "Jeu",
-    "path": "jeu",
+    "title": "Jeux",
+    "path": "jeux",
     "readme": false,
     "children": [
       {
@@ -1209,23 +1216,10 @@
         "children": []
       },
       {
-        "title": "Remue-méninges sur les qualités d’un bon collaborateur",
-        "path": "qualites",
+        "title": "Dilemme du prisonnier",
+        "path": "dilemne_prisonnier",
         "readme": true,
         "children": []
-      },
-      {
-        "title": "Theorie Des Jeux",
-        "path": "theorie_des_jeux",
-        "readme": false,
-        "children": [
-          {
-            "title": "Dilemme du prisonnier",
-            "path": "dilemne_prisonnier",
-            "readme": true,
-            "children": []
-          }
-        ]
       },
       {
         "title": "Jeu Wonder Wander",
