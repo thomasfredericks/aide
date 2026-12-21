@@ -29,6 +29,7 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
   * Audiovisuel
     * [Audiovisuel : galerie](/creation/audiovisuel/galerie/)
     * [Audiovisuel : Processus de travail](/creation/audiovisuel/processus/)
+  * [Créativité](/creation/creativite/)
   * Esthetique
     * [Banque de mots pour l’esthétique](/creation/esthetique/banque/)
     * [Esthétique et public cible de DOOM Eternal](/creation/esthetique/doom/)
@@ -43,7 +44,7 @@ Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez 
     * [Quatre(4) caractéristiques particulières aux œuvres interactives](/creation/interactivite/caracteristiques/)
     * [Conception d’une expérience interactive](/creation/interactivite/conception/)
       * [Interactivité : scénarisation](/creation/interactivite/conception/scenarisation/)
-      * [Production > Maquettage > Technique](/creation/interactivite/conception/technique/)
+      * [Conception d’une expérience :](/creation/interactivite/conception/technique/)
     * [Continuum de l’interactivité](/creation/interactivite/continuum/)
     * [L’interactivité est une conversation](/creation/interactivite/conversation/)
     * [Écoute](/creation/interactivite/ecoute/)

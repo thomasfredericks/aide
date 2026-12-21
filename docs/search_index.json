@@ -590,6 +590,11 @@
         "u": "#/creation/esthetique/banque"
     },
     {
+        "t": "Créativité",
+        "l": "creativite",
+        "u": "#/creation/creativite"
+    },
+    {
         "t": "Audiovisuel : galerie",
         "l": "audiovisuel  galerie",
         "u": "#/creation/audiovisuel/galerie"
@@ -660,8 +665,8 @@
         "u": "#/creation/interactivite/conception"
     },
     {
-        "t": "Production > Maquettage > Technique",
-        "l": "production > maquettage > technique",
+        "t": "Conception d’une expérience :",
+        "l": "conception d’une experience ",
         "u": "#/creation/interactivite/conception/technique"
     },
     {

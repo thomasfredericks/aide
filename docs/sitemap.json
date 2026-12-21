@@ -149,6 +149,12 @@
         ]
       },
       {
+        "title": "Créativité",
+        "path": "creativite",
+        "readme": true,
+        "children": []
+      },
+      {
         "title": "Esthetique",
         "path": "esthetique",
         "readme": false,
@@ -233,7 +239,7 @@
                 "children": []
               },
               {
-                "title": "Production > Maquettage > Technique",
+                "title": "Conception d’une expérience :",
                 "path": "technique",
                 "readme": true,
                 "children": []

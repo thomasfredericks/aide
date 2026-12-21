@@ -23,8 +23,9 @@ Un **jeu vidéo** est un jeu dans lequel un système automatisé est responsable
 
 ## À trier
 
-- [Life Sharing](https://lifesharing.rhizome.org/) *Mot clés : net art, nouveaux médias*.
-- [Cory Arcangel | Super Mario Clouds | Whitney Museum of American Art](https://whitney.org/collection/works/20588) *Mots clés : minimalisme, jeu vidéo, 8 bit, nouveaux médias*.
+- [Playables](https://playables.net/) *Mot clés : jouables, jeu vidéo, expérimental, malin*.
+- [Life Sharing](https://lifesharing.rhizome.org/) *Mot clés : net art, nouveaux médias*.
+- [Cory Arcangel | Super Mario Clouds | Whitney Museum of American Art](https://whitney.org/collection/works/20588) *Mots clés : minimalisme, jeu vidéo, 8 bit, nouveaux médias*.
 
 ## Entrer dans un autre monde
 
