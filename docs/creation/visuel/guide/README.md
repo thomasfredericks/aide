@@ -9,5 +9,5 @@ Ce document permet de :
 ## Exemples
 
 - [guide-normes-graphiques.pdf](https://www.cmontmorency.qc.ca/wp-content/uploads/images/college/logos-et-normes-graphiques/guide-normes-graphiques.pdf)
-- [INRS - Guide Utilisation et normes graphiques](https://inrs.ca/wp-content/uploads/2020/08/INRS-Guide-de-normes-graphiques-identite-visuelle.pdf)
+- [INRS - Guide Utilisation et normes graphiques](https://inrs.ca/linrs/directions-et-services/service-des-communications/logo-et-identite-visuelle/)
 
