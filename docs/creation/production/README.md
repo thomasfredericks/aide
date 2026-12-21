@@ -4,17 +4,22 @@
 
 ```mermaid
 timeline
-    Idéation   : Pitch
-               : Remue-méninges
-               : Raffinement
-    Maquettage : Sénarisation
-               : Planification technique
-               : « Concept art »
-               : « Soundboard »
-               : Faisabilité 
-    Réalisation   : Réalisation des médias finaux
-                  : Assemblage
-                  : Démo / Prototype
-    Opération  : Contrôle de la qualité
-               : Diffusion
+    Idéation   : Remue-méninges
+               : Raffinement
+               : « Pitch »
+    Conception : Scénarisation
+               : Planification technique
+               : Construction de l'univers ( « World Building » )
+               : Illustration préparatoire
+               : Esquisses et simulations visuelles
+               : Tableau sonore (« Soundboard »)
+               : Faisabilité
+    Réalisation   : Médias finaux
+                  : Assemblage
+                  : Alpha (testeurs internes)
+                  : Béta (testeurs externes)
+                  : Ajustements (à la suite des commentaires)
+                  : Prototype (testeu)
+    Opération  : Contrôle de la qualité
+               : Diffusion
 ```
