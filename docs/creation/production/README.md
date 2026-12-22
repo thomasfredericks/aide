@@ -13,7 +13,7 @@ timeline
                : Illustration préparatoire
                : Esquisses et simulations visuelles
                : Tableau sonore (« Soundboard »)
-               : Faisabilité
+               : Faisabilité programmatique
     Réalisation   : Médias finaux
                   : Assemblage
                   : Alpha (testeurs internes)

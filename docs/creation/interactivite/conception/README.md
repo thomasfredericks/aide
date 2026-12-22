@@ -1,5 +1,21 @@
 # Conception d’une expérience interactive
 
+La conception s'insère dans la séquence de production et se décline en plusieurs sous-étapes :
+
+```mermaid
+timeline
+    Idéation   
+    Conception : Scénarisation
+               : Planification technique
+               : Construction de l’univers ( « World Building » )
+               : Illustration préparatoire
+               : Esquisses et simulations visuelles
+               : Tableau sonore (« Soundboard »)
+               : Faisabilité programmatique
+    Réalisation 
+    Opération 
+```
+
 Les mots d’ordre de cette étape sont :
 - [Scénarisation](./scenarisation/).
 - Tests d’approches et d’outils pour la programmation.
