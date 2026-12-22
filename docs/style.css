@@ -31,7 +31,25 @@
   --bracket-arm-length: 40px;
   --bracket-thickness: 1px;
   --bracket-color: #f00;
+  --title-font: "Jersey 25";
+  --text-font: "Roboto Mono";
 }
+
+/*
+"Metal Mania"
+"DotGothic16" yes
+"Jersey 25" yesyes
+"Jacquarda Bastarda 9" unreadable :(
+"Silkscreen" bog
+"Jersey 10" ok
+*/
+
+/*
+"Inconsolata"
+"Roboto Mono" yes
+"Geist Mono" yes
+"Source Code Pro"
+*/
 
 * {
   -webkit-font-smoothing: antialiased;
@@ -43,7 +61,7 @@
 }
 
 .metal-mania-regular {
-  font-family: "Metal Mania", system-ui;
+  font-family: var(--title-font), system-ui;
   font-weight: 400;
   font-style: normal;
 }
@@ -111,11 +129,14 @@ html {
   height: 100%;
 }
 
+
+
+
 body {
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
   color: var(--theme-text);
-  font-family: Source Sans Pro, Helvetica Neue, Arial, sans-serif;
+  font-family: var(--text-font) , Helvetica Neue, Arial, sans-serif;
   font-size: 15px;
   letter-spacing: 0;
   margin: 0;
@@ -324,7 +345,7 @@ main.hidden {
   font-size: 3rem;
   font-weight: 300;
   text-align: center;
-  font-family: "Metal Mania", system-ui;
+  font-family: var(--title-font), system-ui;
   font-weight: 400;
   font-style: normal;
   color: var(--theme-link);
@@ -753,11 +774,11 @@ body {
 }
 
 .markdown-section h1 {
-  margin: 0 auto 2rem;
+  margin: 16px auto 2rem;
   font-size: 3rem;
   font-weight: 300;
   text-align: left;
-  font-family: "Metal Mania", system-ui;
+  font-family: var(--title-font), system-ui;
   font-weight: 400;
   font-style: normal;
   color: var(--theme-link);
@@ -1150,7 +1171,7 @@ figcaption {
 }
 
 .pagination-item-title {
-  font-family: "Metal Mania", system-ui;
+  font-family: var(--title-font), system-ui;
   font-weight: 400;
   font-style: normal;
 }
@@ -1330,7 +1351,7 @@ figcaption {
 }
 
 .app-name-link {
-  font-family: 'Metal Mania', system-ui, -apple-system, sans-serif;
+  font-family: var(--title-font), system-ui, -apple-system, sans-serif;
   text-decoration: none;
   color: var(--theme-highlight, #ff0000);
   letter-spacing: 1px;
@@ -1344,7 +1365,7 @@ figcaption {
 }
 
 .app-index-link {
-  font-family: 'Metal Mania', system-ui, -apple-system, sans-serif;
+  font-family: var(--title-font), system-ui, -apple-system, sans-serif;
   text-decoration: underline;
   color: var(--theme-highlight, #ff0000);
   letter-spacing: 1px;
@@ -1629,4 +1650,37 @@ figcaption {
 /* 1. Masquer complètement la sidebar si elle est présente dans le DOM */
 .sidebar {
   display: none !important;
+}
+
+nav.breadcrumb ol {
+  list-style: none;
+  padding: 0;
+  margin: 0 0;
+  text-transform: capitalize;
+  padding-top: 10px;
+  
+}
+
+ol.breadcrumb--small {
+  font-size: 0.75em;
+}
+
+ol.breadcrumb--smaller {
+  font-size: 0.83em;
+}
+
+ol.breadcrumb--normal {
+  font-size: 1em;
+}
+
+.breadcrumb li {
+  display: inline;
+}
+
+.breadcrumb a {
+  text-decoration: underline;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
 }

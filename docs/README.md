@@ -1,13 +1,13 @@
 # Centre d’aide TOF
 
-Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez le consulter librement, mais vous devez en respecter les règles du droit d’auteur : [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr). 
+Ce site de documentation a été réalisé par Thomas O Fredericks. Vous pouvez le consulter librement, mais vous devez en respecter les règles du droit d’auteur : [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr). L'image suivante est une manipulation de [Déviation-serie-photographique - Blandine Soulage](https://blandinesoulage.com/deviation-serie-photographique/).
 
 ![](./cover.webp)
 
 <!-- INDEX START -->
 * Ateliers
   * [Atelier : affordance en 1 minute](/ateliers/affordance/)
-  * [Remue-méninges sur les qualités d’un bon collaborateur](/ateliers/bon_collaborateur/)
+  * [Remue-méninges sur les qualités d’un bon collaborateur](/ateliers/collaborateur/)
   * [Atelier : Effondrement par contrainte](/ateliers/contrainte/)
   * [Atelier : Modification d’une règle](/ateliers/modification/)
   * [Atelier : Simulation d’un jeu](/ateliers/simulation/)

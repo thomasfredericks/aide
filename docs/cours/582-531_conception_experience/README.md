@@ -321,7 +321,7 @@ Activités en classe :
 Activités en classe :
 
 - **Évaluation**.
-	- Concevoir des règles avec [Bartok](/jeu/bartok/).
+	- Concevoir des règles avec [Bartok](/jeux/bartok/).
 - [Types d’IA](/culture/ia/types/)
 - Exemples de design génératif :
 	- [Alien Language Generator](https://codepen.io/p5art/details/XKWyob)
@@ -334,7 +334,7 @@ Activités en classe :
 	- [Shader Park](https://shaderpark.com/)
 - Carte fantaisiste :
 	- Générateur de carte fantaisiste : [résultat](https://editor.p5js.org/tofredericks/full/vqyUGUoyB).
-	- [Wonder Wander](/jeu/wonder_wander/)
+	- [Wonder Wander](/jeux/wonder_wander/)
 
 
 ## Semaine 9 : 26 octobre / 29 octobre
@@ -346,7 +346,7 @@ Activités en classe :
 Activités en classe :
 
 
-- Développer son sens de communauté avec [L’année de la veille](/jeu/annee_de_la_veille/).
+- Développer son sens de communauté avec [L’année de la veille](/jeux/annee_de_la_veille/).
 - Partage des histoires des communautés.
 - Impression des jeux de carte :
 	- Au Canada : [theplayingcardfactory.com](https://shop.theplayingcardfactory.com/en/full-custom-deck-54-photos/)
@@ -405,9 +405,9 @@ Activités en classe :
 			- des actions basiques disponibles pour les interacteurs ;
 			- des objets sur lesquels les actions peuvent agir ;
 			- des façons dont les interacteurs peuvent faire progresser l’expérience.
-	- [Scénarisation](/creation/interactivite/scenarisation/) 
-	- [Planification technique ](/creation/interactivite/planification/)
-	- [Démo de faisabilité](/creation/interactivite/faisabilite/)
+	- [Conception](/creation/interactivite/conception/)
+	- [Scénarisation](/creation/interactivite/conception/scenarisation/) 
+	- [Planification technique ](/creation/interactivite/conception/technique/)
 - Exemples :
 	- [mammouths](https://mammouths.github.io/projet/#/scenario/)
 	- [pythons-5](https://pythons-5.github.io/Terminal/#/concept/)
@@ -658,12 +658,13 @@ Savoirs essentiels et critères d’évaluation :
 | EVAL-4 | Exposé oral | Individuel au sein d’une équipe | Séance 15 | 28 % |
 
 À remettre :
-
+- [Conception](/creation/interactivite/conception/)
 - En groupe :
-	- [Scénarisation](/creation/interactivite/scenarisation/) 
+	- [Scénarisation](/creation/interactivite/conception/scenarisation/) 
 - Ensuite, tout le monde travaille séparément, sur le même projet :
-	- [Planification technique ](/creation/interactivite/planification/)
-	- [Démo de faisabilité](/creation/interactivite/faisabilite/)
+	- Esthétique
+	- [Technique](/creation/interactivite/conception/scenarisation/)
+	- Démo d’un aspect inconnu de la programmation
 - La remise prend forme d’un site Web à partir d’un modèle :
 	- Pour l’esthétique, remettre des rendus et des captures. Une vidéo avec les éléments visuels et les sons.
 	- Pour la technique, des plans et des tableaux.
